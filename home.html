@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Flippobook</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+Flippobook
+</div>
+
+<div class="nav-actions">
+<button class="nav-btn" onclick="goHome()"> Inicio</button>
+<button class="nav-btn security-btn" onclick="openSecurity()"> Seguridad</button>
+</div>
+
+<div class="nav-user">
+👤 <span id="navUsername"></span>
+</div>
+
+</nav>
+
+
+<!-- LAYOUT PRINCIPAL -->
+<div class="layout">
+
+
+<!-- PANEL IZQUIERDO -->
+<div class="left-panel">
+
+<div class="profile-card">
+<div class="profile-icon"></div>
+<h3 id="username"></h3>
+</div>
+
+<ul class="menu">
+<li> Inicio</li>
+<li> Amigos</li>
+<li> Fotos</li>
+<li> Videos</li>
+</ul>
+
+</div>
+
+
+<!-- FEED CENTRAL -->
+<div class="feed">
+
+<div class="create-post">
+<input placeholder="¿Qué estás pensando?" id="postText">
+<button onclick="createPost()">Publicar</button>
+</div>
+
+<div id="posts">
+
+<div class="post">
+<h3>Dani</h3>
+<img class="post-img" src="/download.jpg">
+<p>Me chocaron el carro</p>
+
+<div class="post-actions">
+<button onclick="like(this)">👍 Me gusta</button>
+<button onclick="share()">Compartir</button>
+<span class="likes">0</span>
+</div>
+
+</div>
+
+
+<div class="post">
+
+<h3>Ojeda</h3>
+
+<img class="post-img" src="/5f8371a354e28a05af31ef7047aff88c.jpg">
+
+<p>Choque la camioneta .</p>
+
+<div class="post-actions">
+<button onclick="like(this)">👍 Me gusta</button>
+<button onclick="share()">Compartir</button>
+<span class="likes">0</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- PANEL DERECHO -->
+<div class="friends">
+
+<h3>Amigos</h3>
+
+<ul>
+<li><div class="friend-icon">👤</div> Mauricio</li>
+<li><div class="friend-icon">👤</div> Daniel</li>
+<li><div class="friend-icon">👤</div> Ojeda</li>
+</ul>
+
+<div class="trending">
+<h3>Tendencias</h3>
+<p>#choque en cantera</p>
+<p>#baboson chocan</p>
+<p>#ojeda</p>
+</div>
+
+</div>
+
+
+</div> <!-- ESTE ES EL CIERRE CORRECTO DE LAYOUT -->
+
+
+<script src="feed.js"></script>
+
+<script>
+function openSecurity(){
+window.location.href="security.html"
+}
+
+function goHome(){
+window.location.href="home.html"
+}
+</script>
+
+</body>
+</html>

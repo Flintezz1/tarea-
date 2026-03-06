@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<title>Seguridad</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2>Flipobook</h2>
+
+<div class="nav-actions">
+
+<div class="nav-actions">
+
+<button class="nav-btn home-btn" onclick="goHome()">
+🏠 Inicio
+</button>
+
+<button class="nav-btn security-btn" onclick="openSecurity()">
+🔐 Seguridad
+</button>
+
+</div>
+
+</nav>
+
+
+<div class="security-container">
+
+<h1>Seguridad de la Cuenta</h1>
+
+<button class="generate-btn" onclick="generateHashes()">
+Generar Hash de la contraseña
+</button>
+
+
+<table class="hash-table">
+
+<thead>
+
+<tr>
+
+<th>Algoritmo</th>
+<th>Hash generado</th>
+
+</tr>
+
+</thead>
+
+<tbody id="hashResults">
+
+</tbody>
+
+</table>
+
+
+<div class="hash-info">
+
+<h2>¿Para qué sirven estos algoritmos?</h2>
+
+<div class="info-card">
+
+<h3>SHA256</h3>
+
+<p>
+Es un algoritmo criptográfico que genera un hash de 256 bits. Se utiliza para
+verificar la integridad de los datos y es muy común en sistemas de seguridad y
+tecnologías como blockchain.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>SHA384</h3>
+
+<p>
+Es una variante más robusta de la familia SHA-2 que produce un hash de 384 bits.
+Se utiliza en sistemas donde se requiere mayor seguridad criptográfica.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>SHA512</h3>
+
+<p>
+Genera un hash de 512 bits y ofrece mayor resistencia frente a ataques
+criptográficos. Es usado en sistemas de autenticación y firmas digitales.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<h3>PBKDF2</h3>
+
+<p>
+Es una función de derivación de claves utilizada para proteger contraseñas.
+Aplica múltiples iteraciones al hash para hacer más difícil los ataques de
+fuerza bruta.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script src="security.js"></script>
+
+</body>
+</html>

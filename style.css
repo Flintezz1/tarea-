@@ -1,0 +1,342 @@
+/* RESET */
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#eef2f7;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#1877f2;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 25px;
+box-shadow:0 2px 10px rgba(0,0,0,0.2);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.search{
+padding:8px;
+border-radius:20px;
+border:none;
+width:200px;
+}
+
+.nav-actions{
+display:flex;
+gap:12px;
+}
+
+.nav-btn{
+background:white;
+color:#1877f2;
+border:none;
+padding:8px 16px;
+border-radius:20px;
+font-weight:bold;
+cursor:pointer;
+transition:0.2s;
+}
+
+.nav-btn:hover{
+background:#e4e6eb;
+}
+
+.security-btn{
+background:#0a5bd3;
+color:white;
+}
+
+.security-btn:hover{
+background:#0847a8;
+}
+
+.nav-user{
+font-weight:bold;
+}
+
+/* LAYOUT PRINCIPAL */
+
+.layout{
+display:flex;
+justify-content:center;
+align-items:flex-start;
+gap:25px;
+margin-top:25px;
+padding:0 20px;
+}
+
+/* PANEL IZQUIERDO */
+
+.left-panel{
+width:220px;
+flex-shrink:0;
+}
+
+.profile-card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+.profile-icon{
+font-size:40px;
+margin-bottom:10px;
+}
+
+/* MENU */
+
+.menu{
+list-style:none;
+padding:0;
+margin:0;
+background:white;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.menu li{
+padding:10px;
+border-bottom:1px solid #eee;
+cursor:pointer;
+}
+
+.menu li:hover{
+background:#f0f2f5;
+}
+
+/* FEED CENTRAL */
+
+.feed{
+width:520px;
+flex-shrink:0;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* CREAR POST */
+
+.create-post{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.create-post input{
+width:80%;
+padding:10px;
+border-radius:20px;
+border:1px solid #ccc;
+}
+
+.create-post button{
+padding:10px 15px;
+margin-left:10px;
+background:#1877f2;
+color:white;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* PUBLICACIONES */
+
+.post{
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+border:1px solid #ddd;
+}
+
+.post h3{
+margin-top:0;
+}
+
+.post p{
+margin:10px 0;
+}
+
+/* IMAGEN POST */
+
+.post-img{
+width:100%;
+border-radius:10px;
+margin:10px 0;
+max-height:350px;
+object-fit:cover;
+transition:transform 0.3s;
+}
+
+.post-img:hover{
+transform:scale(1.02);
+}
+
+/* ACCIONES POST */
+
+.post-actions{
+border-top:1px solid #ddd;
+margin-top:10px;
+padding-top:10px;
+display:flex;
+gap:10px;
+}
+
+.post button{
+background:#1877f2;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.post button:hover{
+background:#145ecc;
+}
+
+.likes{
+margin-left:10px;
+font-weight:bold;
+}
+
+/* PANEL AMIGOS */
+
+.friends{
+width:240px;
+flex-shrink:0;
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+border:1px solid #ddd;
+}
+
+.friends h3{
+margin-top:0;
+border-bottom:1px solid #ddd;
+padding-bottom:8px;
+}
+
+/* LISTA AMIGOS */
+
+.friends ul{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+.friends li{
+display:flex;
+align-items:center;
+gap:10px;
+padding:8px 0;
+border-bottom:1px solid #eee;
+}
+
+.friends li:last-child{
+border-bottom:none;
+}
+
+.friend-icon{
+background:#1877f2;
+color:white;
+border-radius:50%;
+width:30px;
+height:30px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:14px;
+}
+
+/* TENDENCIAS */
+
+.trending{
+margin-top:20px;
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.trending p{
+margin:8px 0;
+color:#1877f2;
+cursor:pointer;
+}
+
+/* PAGINA SEGURIDAD */
+
+.security-container{
+width:900px;
+margin:auto;
+margin-top:40px;
+}
+
+.generate-btn{
+background:#1877f2;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+margin-bottom:20px;
+}
+
+.generate-btn:hover{
+background:#145ecc;
+}
+
+.hash-table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.hash-table th{
+background:#1877f2;
+color:white;
+padding:10px;
+}
+
+.hash-table td{
+padding:10px;
+border-bottom:1px solid #ddd;
+word-break:break-all;
+}
+
+.hash-info{
+margin-top:40px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.info-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.info-card h3{
+color:#1877f2;
+}
